@@ -1,5 +1,9 @@
 # ssm_gazebo
 
+Master's thesis project (ENSMM, with PT Dirgantara Indonesia): a surface-to-surface missile simulation with ROS 1 and Gazebo. A MATLAB / Simulink model of the aerodynamics and control logic is coupled to Gazebo through a custom plugin (`ssm_simulink_connect`) and demonstrated on terrain worlds (`ssm_worlds`). The warhead is not modelled.
+
+## Setup notes
+
 how to add the path
 
 
